@@ -1,8 +1,6 @@
-# 🎹 Piano-Guitar
+# 🎹 Piano-Guitarra
 
 Um instrumento musical monofónico para **Arduino Uno**, onde 7 botões tocam as notas de uma escala, um joystick controla a oitava e o *pitch bend*, e um buzzer produz o som.
-
-![Esquema do circuito](assets/schematic.png)
 
 ## 📖 Sobre o Projeto
 
